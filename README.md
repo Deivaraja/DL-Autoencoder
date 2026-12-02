@@ -203,7 +203,8 @@ visualize_denoising(model, test_loader)
 <img width="622" height="497" alt="image" src="https://github.com/user-attachments/assets/650d747e-fa84-4775-b74d-2bf3ba890f61" />
 
 ### Training loss
-<img width="443" height="179" alt="image" src="https://github.com/user-attachments/assets/e75de43c-3c27-43d4-9d1e-bc72fa1f237b" />
+<img width="560" height="142" alt="image" src="https://github.com/user-attachments/assets/f3db6d66-e18f-47ae-9d3c-f434761e2d1e" />
+
 
 
 ## Original vs Noisy Vs Reconstructed Image
