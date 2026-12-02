@@ -162,8 +162,8 @@ def visualize_denoising(model, loader, num_images=10):
     noisy_images = noisy_images.cpu().numpy()
     outputs = outputs.cpu().numpy()
 
-    print("Name : I Karthik ")
-    print("Register Number : 212224040121 ")
+    print("Name : Deivaraja R ")
+    print("Register Number : 212224240031 ")
 
     plt.figure(figsize=(18, 6))
 
